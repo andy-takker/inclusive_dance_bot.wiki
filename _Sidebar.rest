@@ -4,5 +4,7 @@
 * `Функции обычного пользователя`_
 
 
-.. _`Главная`:
+.. _`Главная`: https://github.com/andy-takker/inclusive_dance_bot/wiki
 .. _`Основные концепции`: 1.-Basic-Concepts
+.. _`Функции администратора`: 2.-Admin-Functions
+.. _`Функции обычного пользователя`: 3.-Simple-User-Functions
