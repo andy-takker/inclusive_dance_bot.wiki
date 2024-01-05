@@ -1,3 +1,5 @@
 Bot Demo: `@some_telegram_demo_bot`_
+Author: `Sergey Natalenko`_
 
 .. _`@some_telegram_demo_bot`: https://t.me/some_telegram_demo_bot
+.. _`Sergey Natalenko`: https://www.linkedin.com/in/sergey-natalenko
